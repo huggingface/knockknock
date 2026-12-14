@@ -74,7 +74,7 @@ def main():
         "--channel", type=str, required=True, help="The slack room to log.")
     slack_parser.add_argument(
         "--user-mentions", type=lambda s: s.split(","), required=False, default=[],
-        help="Optional user ids to notify, as comma seperated list.")
+        help="Optional user ids to notify, as comma separated list.")
     slack_parser.set_defaults(sender_func=slack_sender)
 
     # DingTalk
@@ -86,7 +86,7 @@ def main():
         help="The webhook URL to access your dingtalk chatroom")
     dingtalk_parser.add_argument(
         "--user-mentions", type=lambda s: s.split(","), required=False, default=[],
-        help="Optional user's phone number to notify, as comma seperated list.")
+        help="Optional user's phone number to notify, as comma separated list.")
     dingtalk_parser.add_argument(
         "--secret", type=str, required=False, default='',
         help="Optional the dingtalk chatroom robot's secret")
